@@ -1,4 +1,4 @@
--TODO: Add links to utility packages for post-processing and vmd scripts (add to pinned README in organization)
+- TODO: Add links to utility packages for post-processing and vmd scripts (add to pinned README in organization)
 
 - Two pinned folders: (1) In-progress projects (2) Published work
 - Link to individual repositories in README related to the relevant projects
@@ -9,7 +9,7 @@
   3. List projects by year to stay organized
   4. Use tables to list out projects
 
-*Working Projects
+* Working Projects
   1. Use tables to list out projects
   2. LAMMPS-X repository: Contains all files to run simulations (including initialization python scripts)
   3. post-processing repos: Generate figures/results
