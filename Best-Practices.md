@@ -1,4 +1,5 @@
 - TODO: Add links to utility packages for post-processing and vmd scripts (add to pinned README in organization)
+- TODO: Nick should create a README template of a repo
 
 - Two pinned folders: (1) In-progress projects (2) Published work
 - Link to individual repositories in README related to the relevant projects
